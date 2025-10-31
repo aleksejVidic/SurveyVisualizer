@@ -1,0 +1,19 @@
+{
+  "files": {
+    "main.css": "/SurveyVisualizer/static/css/main.ce9cfa2c.css",
+    "main.js": "/SurveyVisualizer/static/js/main.47839b7f.js",
+    "static/js/13.3a4ce290.chunk.js": "/SurveyVisualizer/static/js/13.3a4ce290.chunk.js",
+    "static/js/453.2062c31b.chunk.js": "/SurveyVisualizer/static/js/453.2062c31b.chunk.js",
+    "static/js/420.5a81f4a2.chunk.js": "/SurveyVisualizer/static/js/420.5a81f4a2.chunk.js",
+    "index.html": "/SurveyVisualizer/index.html",
+    "main.ce9cfa2c.css.map": "/SurveyVisualizer/static/css/main.ce9cfa2c.css.map",
+    "main.47839b7f.js.map": "/SurveyVisualizer/static/js/main.47839b7f.js.map",
+    "13.3a4ce290.chunk.js.map": "/SurveyVisualizer/static/js/13.3a4ce290.chunk.js.map",
+    "453.2062c31b.chunk.js.map": "/SurveyVisualizer/static/js/453.2062c31b.chunk.js.map",
+    "420.5a81f4a2.chunk.js.map": "/SurveyVisualizer/static/js/420.5a81f4a2.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.ce9cfa2c.css",
+    "static/js/main.47839b7f.js"
+  ]
+}
